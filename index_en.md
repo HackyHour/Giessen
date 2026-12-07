@@ -42,8 +42,8 @@ If you want to present an issue, you can simply open an issue in GitHub or conta
 
 The past dates were mainly in English, so the notes are also mainly in English. From HackyHour 15 onwards, we will try to offer the notes in German and English.
 
-| Date | Topic | Notes & summaries |
-| ---------- |--------------| ----------:|
+| Date       |        Topic |
+| ---------- |--------------|
 | 25.11.2026 | **Third-Party Funding Monitor as an example of programming with AI.**<br>Roman Henke is the project manager for [DIGITRANSFER][digt] at the [JLU Start-up Centre][ecm]. As well as presenting the external funding monitor for start-up founders, he uses this in-house development to demonstrate the extent to which AI can help those without any programming experience, and where its limitations lie. <br>Language of the presentation: German |
 | 28.10.2026 | **Linux installation party**<br>Linux is free, secure, and privacy-friendly. It gives you full control over your laptop, saves you money, and opens the door to a huge, helpful community. For anyone who wants to work productively and independently, Linux is the top choice. Together with Makerspace Gießen, we’ll help you with the installation and your first steps with Linux. Presentations will be held in German; all helpers speak English.|
 | 23.09.2026 | **Publication pipeline with Pandoc**<br>Christian Krippes is an employee of the University Library. In his presentation, he will explain how Pandoc can be used to generate texts in multiple formats and thus reach different target groups. Lecture language: German<br> |
@@ -55,49 +55,49 @@ The past dates were mainly in English, so the notes are also mainly in English. 
 | 25.03.2026 |**Nextcloud – European alternative to cloud storage, calendars, to-do lists and more**<br>Nils Seipel is the founder and managing director of flux – werk gGmbH and will report on his experience with Nextcloud in his own company. Lecture language: German||
 | 25.02.2026 | **Linux installation party**<br>On this day, we will help you install Linux.||
 | 28.01.2026 | **License me, if you can.**<br>Andre Pietsch is a research data consultant at JLU and will give an overview of the common licences for research data and software in this lecture. He will also discuss the problems and difficulties that can arise when selecting such licences. Lecture language: German ||
-| 24.12.2025 | No event due to holidays | 🎄️ |
-| 26.11.2025 | Open Discussion | Review of 2025, Topics for 2026 | |
-| 22.10.2025 | Linux installation party | ||
-| 24.09.2025 | Open Discussion | [Notes #31](/notes/2025-09-24-HackyHour-31.md) |
-| 23.07.2025 | Cancelled | |
-| 27.08.2025 | Cancelled | |
-| 25.06.2025 | The Model Context Protocol (MCP), OpenWrt | |
-| 28.05.2025 | LoRaWAN: Sending sensor data affordable, wireless and slow over long distances | |
-| 23.04.2025 | Linux installation party ||
-| 26.03.2025 | Cancelled | |
-| 26.02.2025 | Offene Diskussion | | 
-| 22.01.2025 | Field report 38C3, Group watch: 38C3 talks| We will vote on which lectures and how many we will watch. |
-| 25.12.2024 | No event due to holidays | 🎄️ |
-| 27.11.2024 | D.I.Y.: Create ChatBots and Agents with LangChain & LangGraph||
-| 23.10.2024 | ~~D.I.Y.: Create ChatBots and Agents with LangChain & LangGraph~~, Open Discussion||
-| 25.09.2024 | Introduction to simple data analysis in the Linux shell |[Notes #23](/notes/2024-09-25-HackyHour-23.md)|
-| 22.08.2024 | No event due to holidays | 🏖️ |
-| 24.07.2024 | Text search with regular expressions: What is it and how do I use it?  |[Notes #22 (German)](/notes/2024-07-24-HackyHour-22.md)|
-| 26.06.2024 | Query OpenStreetMap with Overpass turbo, Open Discussion |[Notes #21 (German)](/notes/2024-06-26-HackyHour-21.md)|
-| 22.05.2024 | Open Discussion, "Blender instead of Fusion, GeoNodes und procedural generation to the rescue" | |
-| 24.04.2024 | The Opendata portal of the DWD | [Notes #19 (German)](/notes/2024-04-24-HackyHour-19.md) |
-| 27.03.2024 | The [OwwerOrschelemProjekt][oop] introduces itself | [Notes #18 (German)](/notes/2024-03-27-HackyHour-18.md) |
-| 28.02.2024 | Open discussion |[Notes #17 (German)](/notes/2024-02-28-HackyHour-17.md)|
-| 24.01.2024 | Introduction to Virtual Reality| [Notes #16](/notes/2024-01-24-HackyHour-16.md)|
-| 27.12.2023 | No HackyHour due to Christmas vacations ||
-| 2023-11-22 | Kubernetes: Overview & Introduction |[Notes #15](/notes/2023-11-22-HackyHour-15.md)|
-| 2023-10-25 | Backups, Horse skull model in augmented reality|[Notes #14](/notes/2023-10-25-HackyHour-14.md)|
-| 2023-09-27 | Open Discussion |[Notes #13](/notes/2023-09-27-HackyHour-13.md)|
-| 2023-08-23 | **No event due to holidays**||
-| 2023-07-26 | What is Git?,<br> How to use GitLab as a scientist| [Notes #12](/notes/2023-07-26-HackyHour-12.md)
-| 2023-06-28 | AI models (LLMs) on your desktop computer | [Notes #11](/notes/2023-06-28-HackyHour-11.md)
-| 2023-05-24 | Introduction to Ansible | [Notes #10](/notes/2023-05-24-HackyHour-10.md)
-| 2023-04-26 | Using continuous intigration in teaching | [Notes #9](/notes/2023-04-26-HackyHour-9.md)
-| 2023-03-22 | Prototyping | [Notes #8](/notes/2023-03-22-HackyHour-8.md)
-| 2023-02-22 | AIs impact on teaching. This event will be a collaboration with Hessenhub.You can find a detailed event description [on their site][hessenhub] | [Notes #7](/notes/2023-02-22-HackyHour-7.md)|
-| 2023-01-25 | AI-Introduction, AI-Assistants | [Notes #6](/notes/2023-01-25-HackyHour-6.md)|
-| 2022-12-28 | **Canceled due to holidays**||
-| 2022-11-23 | "License me if you can... or if you are allowed to", <br>"Markdown-based-Note-Taking-Apps",<br>"Visualization of Relational Data" | [Notes #5](/notes/2022-11-23-HackyHour-5.md)|
-| 2022-10-26 | Datascraping | [Notes #4](/notes/2022-10-26-HackyHour-4.md)|
-| 2022-09-28 | Semantic Media Wiki, pandoc |[Notes #3](/notes/2022-09-28-HackyHour-3.md)|
-| 2022-08-24 | **Canceled due to holidays**||
-| 2022-07-27 | Jupyter Notebooks | [Notes #2](/notes/2022-07-27-HackyHour-2.md)|
-| 2022-06-22 | Inkscape: Freely create print-ready scientific figures and posters. | [Notes #1](/notes/2022-06-22-HackyHour-1.md) |
+| 24.12.2025 | No event due to holidays  🎄️ |
+| 26.11.2025 | Open Discussion  Review of 2025, Topics for 2026 | |
+| 22.10.2025 | Linux installation party |
+| 24.09.2025 | Open Discussion [Notes #31](/notes/2025-09-24-HackyHour-31.md) |
+| 23.07.2025 | Cancelled |
+| 27.08.2025 | Cancelled |
+| 25.06.2025 | The Model Context Protocol (MCP), OpenWrt |
+| 28.05.2025 | LoRaWAN: Sending sensor data affordable, wireless and slow over long distances |
+| 23.04.2025 | Linux installation party |
+| 26.03.2025 | Cancelled |
+| 26.02.2025 | Offene Diskussion |
+| 22.01.2025 | Field report 38C3, Group watch: 38C3 talks We will vote on which lectures and how many we will watch. |
+| 25.12.2024 | No event due to holidays 🎄️ |
+| 27.11.2024 | D.I.Y.: Create ChatBots and Agents with LangChain & LangGraph|
+| 23.10.2024 | ~~D.I.Y.: Create ChatBots and Agents with LangChain & LangGraph~~, Open Discussion|
+| 25.09.2024 | Introduction to simple data analysis in the Linux shell [Notes #23](/notes/2024-09-25-HackyHour-23.md)|
+| 22.08.2024 | No event due to holidays 🏖️ |
+| 24.07.2024 | Text search with regular expressions: What is it and how do I use it?  [Notes #22 (German)](/notes/2024-07-24-HackyHour-22.md)|
+| 26.06.2024 | Query OpenStreetMap with Overpass turbo, Open Discussion [Notes #21 (German)](/notes/2024-06-26-HackyHour-21.md)|
+| 22.05.2024 | Open Discussion, "Blender instead of Fusion, GeoNodes und procedural generation to the rescue" |
+| 24.04.2024 | The Opendata portal of the DWD [Notes #19 (German)](/notes/2024-04-24-HackyHour-19.md) |
+| 27.03.2024 | The [OwwerOrschelemProjekt][oop] introduces itself [Notes #18 (German)](/notes/2024-03-27-HackyHour-18.md) |
+| 28.02.2024 | Open discussion [Notes #17 (German)](/notes/2024-02-28-HackyHour-17.md)|
+| 24.01.2024 | Introduction to Virtual Reality [Notes #16](/notes/2024-01-24-HackyHour-16.md)|
+| 27.12.2023 | No HackyHour due to Christmas vacations |
+| 2023-11-22 | Kubernetes: Overview & Introduction [Notes #15](/notes/2023-11-22-HackyHour-15.md)|
+| 2023-10-25 | Backups, Horse skull model in augmented reality [Notes #14](/notes/2023-10-25-HackyHour-14.md)|
+| 2023-09-27 | Open Discussion [Notes #13](/notes/2023-09-27-HackyHour-13.md)|
+| 2023-08-23 | **No event due to holidays**|
+| 2023-07-26 | What is Git?,<br> How to use GitLab as a scientist [Notes #12](/notes/2023-07-26-HackyHour-12.md)|
+| 2023-06-28 | AI models (LLMs) on your desktop computer [Notes #11](/notes/2023-06-28-HackyHour-11.md)|
+| 2023-05-24 | Introduction to Ansible [Notes #10](/notes/2023-05-24-HackyHour-10.md)|
+| 2023-04-26 | Using continuous intigration in teaching [Notes #9](/notes/2023-04-26-HackyHour-9.md)|
+| 2023-03-22 | Prototyping [Notes #8](/notes/2023-03-22-HackyHour-8.md)|
+| 2023-02-22 | AIs impact on teaching. This event will be a collaboration with Hessenhub.You can find a detailed event description [on their site][hessenhub] [Notes #7](/notes/2023-02-22-HackyHour-7.md)|
+| 2023-01-25 | AI-Introduction, AI-Assistants [Notes #6](/notes/2023-01-25-HackyHour-6.md)|
+| 2022-12-28 | **Canceled due to holidays**|
+| 2022-11-23 | "License me if you can... or if you are allowed to", <br>"Markdown-based-Note-Taking-Apps",<br>"Visualization of Relational Data" [Notes #5](/notes/2022-11-23-HackyHour-5.md)|
+| 2022-10-26 | Datascraping [Notes #4](/notes/2022-10-26-HackyHour-4.md)|
+| 2022-09-28 | Semantic Media Wiki, pandoc [Notes #3](/notes/2022-09-28-HackyHour-3.md)|
+| 2022-08-24 | **Canceled due to holidays**|
+| 2022-07-27 | Jupyter Notebooks [Notes #2](/notes/2022-07-27-HackyHour-2.md)|
+| 2022-06-22 | Inkscape: Freely create print-ready scientific figures and posters. [Notes #1](/notes/2022-06-22-HackyHour-1.md) |
 
 [oop]: owwerorschelemproject.wordpress.com
 [digt]: https://www.uni-giessen.de/de/fbz/fb02/fb/einrichtungen/ecm/digit
